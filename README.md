@@ -1,0 +1,1 @@
+Extend final Java classes!
