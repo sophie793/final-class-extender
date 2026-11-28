@@ -14,17 +14,14 @@
    along with final-class-extender.  If not, see <https://www.gnu.org/licenses/>.
 */
 
-package indie.avishek3;
+package indie.dev.avishek.final_class_extender;
 
 import org.apache.commons.cli.*;
-import org.apache.commons.cli.help.HelpFormatter;
-import java.io.IOException;
 
 public class App {
     public static void main(String[] args) {
         var allOptions = new Options();
         var commandLineParser = new DefaultParser();
-        var commandLineHelpFormatter = HelpFormatter.builder().get();
 
         try {
             var commandLine = commandLineParser.parse(allOptions, args);
