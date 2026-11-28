@@ -1,4 +1,4 @@
-/* Copyright (C) avishek3 avishek3@myyahoo.com
+/* Copyright (C) Avishek Gorai avishek3@myyahoo.com
 
    final-class-extender is free software: you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by
@@ -14,24 +14,14 @@
    along with final-class-extender.  If not, see <https://www.gnu.org/licenses/>.
 */
 
-package indie.dev.avishek.final_class_extender;
+package indie.dev.avishek;
 
-import org.apache.commons.cli.*;
+import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.Test;
 
-public class App {
-    public static void main(String[] args) {
-        var allOptions = new Options();
-        var commandLineParser = new DefaultParser();
-
-        try {
-            var commandLine = commandLineParser.parse(allOptions, args);
-
-            for (String argument : commandLine.getArgs()) {
-                System.out.println(argument);
-            }
-        }
-        catch (ParseException theParseException) {
-            System.err.println(theParseException);
-        }
+public class FinalClassExtenderTest {
+    @Test
+    public void shouldAnswerWithTrue() {
+        Assertions.assertTrue(true);
     }
 }
