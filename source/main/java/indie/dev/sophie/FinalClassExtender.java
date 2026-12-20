@@ -14,7 +14,7 @@
    along with final-class-extender.  If not, see <https://www.gnu.org/licenses/>.
 */
 
-package indie.dev.avishek;
+package indie.dev.sophie;
 
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;

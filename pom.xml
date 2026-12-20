@@ -3,9 +3,9 @@
     <modelVersion>4.0.0</modelVersion>
     
     <parent>
-        <groupId>indie.dev.avishek</groupId>
+        <groupId>indie.dev.sophie</groupId>
         <artifactId>java-parent-project</artifactId>
-        <version>1.0.2</version>
+        <version>1.0.7</version>
     </parent>
 
     <artifactId>final-class-extender</artifactId>
@@ -29,7 +29,7 @@
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.7.0</version>
                 <configuration>
-                    <mainClass>indie.dev.avishek.FinalClassExtender</mainClass>
+                    <mainClass>indie.dev.sophie.FinalClassExtender</mainClass>
                 </configuration>
             </plugin>
             <plugin>
