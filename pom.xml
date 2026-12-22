@@ -11,7 +11,7 @@
     <artifactId>final-class-extender</artifactId>
     <version>1.0-SNAPSHOT</version>
     <description>A program to generate a class declaration that just calls the methods of the final class.</description>
-    <url>https://codeberg.org/avishek3/final-class-extender.git</url>
+    <url>https://github.com/sophie793/final-class-extender</url>
     <name>final-class-extender</name>
     
     <dependencies>
